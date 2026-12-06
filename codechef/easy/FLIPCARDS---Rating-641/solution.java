@@ -19,7 +19,7 @@ class Codechef
             }
             else
             {
-                System.out.println(Math.min(x,y));
+                System.out.println(Math.min(y,x-y));
             }
         }
 	}
