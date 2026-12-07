@@ -61,7 +61,7 @@ Output
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-06T05:22:38.763Z  
+**Submitted:** 2026-12-06T05:21:47.527Z  
 
 ```java
 import java.util.*;
@@ -85,7 +85,7 @@ class Codechef
             }
             else
             {
-                System.out.println(Math.min(y,x-y));
+                System.out.println(Math.min(x,y));
             }
         }
 	}
